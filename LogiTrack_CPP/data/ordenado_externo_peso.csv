@@ -1,0 +1,101 @@
+ID_Seguimiento,Cliente,Telefono,Peso,Prioridad,Fecha,Origen,Destino
+1014,Jose Martinez 51,91001850,0.5,3,2026-11-23,La Ceiba,Choluteca
+1089,Carlos Perez 1,91000000,0.5,1,2026-11-01,Tegucigalpa,La Ceiba
+1065,Ana Gomez 52,91001887,1,1,2026-11-24,Comayagua,Danli
+1074,Maria Lopez 2,91000037,1,2,2026-11-02,San Pedro Sula,Comayagua
+1031,Luis Rivera 53,91001924,1.5,2,2026-11-25,Choluteca,Tegucigalpa
+1055,Jose Martinez 3,91000074,1.5,3,2026-11-03,La Ceiba,Choluteca
+1003,Sofia Castro 54,91001961,2,3,2026-11-26,Danli,San Pedro Sula
+1029,Ana Gomez 4,91000111,2,1,2026-11-04,Comayagua,Danli
+1040,Carlos Perez 55,91001998,2.5,1,2026-11-27,Tegucigalpa,La Ceiba
+1086,Luis Rivera 5,91000148,2.5,2,2026-11-05,Choluteca,Tegucigalpa
+1075,Maria Lopez 56,91002035,3,2,2026-11-28,San Pedro Sula,Comayagua
+1087,Sofia Castro 6,91000185,3,3,2026-11-06,Danli,San Pedro Sula
+1091,Jose Martinez 57,91002072,3.5,3,2026-11-01,La Ceiba,Choluteca
+1093,Carlos Perez 7,91000222,3.5,1,2026-11-07,Tegucigalpa,La Ceiba
+1063,Ana Gomez 58,91002109,4,1,2026-11-02,Comayagua,Danli
+1037,Maria Lopez 8,91000259,4,2,2026-11-08,San Pedro Sula,Comayagua
+1058,Luis Rivera 59,91002146,4.5,2,2026-11-03,Choluteca,Tegucigalpa
+1098,Jose Martinez 9,91000296,4.5,3,2026-11-09,La Ceiba,Choluteca
+1004,Sofia Castro 60,91002183,5,3,2026-11-04,Danli,San Pedro Sula
+1019,Ana Gomez 10,91000333,5,1,2026-11-10,Comayagua,Danli
+1052,Carlos Perez 61,91002220,5.5,1,2026-11-05,Tegucigalpa,La Ceiba
+1095,Luis Rivera 11,91000370,5.5,2,2026-11-11,Choluteca,Tegucigalpa
+1060,Maria Lopez 62,91002257,6,2,2026-11-06,San Pedro Sula,Comayagua
+1084,Sofia Castro 12,91000407,6,3,2026-11-12,Danli,San Pedro Sula
+1028,Jose Martinez 63,91002294,6.5,3,2026-11-07,La Ceiba,Choluteca
+1026,Carlos Perez 13,91000444,6.5,1,2026-11-13,Tegucigalpa,La Ceiba
+1011,Ana Gomez 64,91002331,7,1,2026-11-08,Comayagua,Danli
+1053,Maria Lopez 14,91000481,7,2,2026-11-14,San Pedro Sula,Comayagua
+1032,Luis Rivera 65,91002368,7.5,2,2026-11-09,Choluteca,Tegucigalpa
+1069,Jose Martinez 15,91000518,7.5,3,2026-11-15,La Ceiba,Choluteca
+1020,Sofia Castro 66,91002405,8,3,2026-11-10,Danli,San Pedro Sula
+1083,Ana Gomez 16,91000555,8,1,2026-11-16,Comayagua,Danli
+1067,Carlos Perez 67,91002442,8.5,1,2026-11-11,Tegucigalpa,La Ceiba
+1007,Luis Rivera 17,91000592,8.5,2,2026-11-17,Choluteca,Tegucigalpa
+1048,Maria Lopez 68,91002479,9,2,2026-11-12,San Pedro Sula,Comayagua
+1008,Sofia Castro 18,91000629,9,3,2026-11-18,Danli,San Pedro Sula
+1002,Jose Martinez 69,91002516,9.5,3,2026-11-13,La Ceiba,Choluteca
+1043,Carlos Perez 19,91000666,9.5,1,2026-11-19,Tegucigalpa,La Ceiba
+1010,Ana Gomez 70,91002553,10,1,2026-11-14,Comayagua,Danli
+1064,Maria Lopez 20,91000703,10,2,2026-11-20,San Pedro Sula,Comayagua
+1054,Luis Rivera 71,91002590,10.5,2,2026-11-15,Choluteca,Tegucigalpa
+1000,Jose Martinez 21,91000740,10.5,3,2026-11-21,La Ceiba,Choluteca
+1068,Sofia Castro 72,91002627,11,3,2026-11-16,Danli,San Pedro Sula
+1057,Ana Gomez 22,91000777,11,1,2026-11-22,Comayagua,Danli
+1027,Carlos Perez 73,91002664,11.5,1,2026-11-17,Tegucigalpa,La Ceiba
+1094,Luis Rivera 23,91000814,11.5,2,2026-11-23,Choluteca,Tegucigalpa
+1085,Maria Lopez 74,91002701,12,2,2026-11-18,San Pedro Sula,Comayagua
+1097,Sofia Castro 24,91000851,12,3,2026-11-24,Danli,San Pedro Sula
+1024,Jose Martinez 75,91002738,12.5,3,2026-11-19,La Ceiba,Choluteca
+1006,Carlos Perez 25,91000888,12.5,1,2026-11-25,Tegucigalpa,La Ceiba
+1042,Ana Gomez 76,91002775,13,1,2026-11-20,Comayagua,Danli
+1038,Maria Lopez 26,91000925,13,2,2026-11-26,San Pedro Sula,Comayagua
+1016,Luis Rivera 77,91002812,13.5,2,2026-11-21,Choluteca,Tegucigalpa
+1088,Jose Martinez 27,91000962,13.5,3,2026-11-27,La Ceiba,Choluteca
+1046,Sofia Castro 78,91002849,14,3,2026-11-22,Danli,San Pedro Sula
+1025,Ana Gomez 28,91000999,14,1,2026-11-28,Comayagua,Danli
+1001,Carlos Perez 79,91002886,14.5,1,2026-11-23,Tegucigalpa,La Ceiba
+1033,Luis Rivera 29,91001036,14.5,2,2026-11-01,Choluteca,Tegucigalpa
+1071,Maria Lopez 80,91002923,15,2,2026-11-24,San Pedro Sula,Comayagua
+1045,Sofia Castro 30,91001073,15,3,2026-11-02,Danli,San Pedro Sula
+1015,Jose Martinez 81,91002960,15.5,3,2026-11-25,La Ceiba,Choluteca
+1013,Carlos Perez 31,91001110,15.5,1,2026-11-03,Tegucigalpa,La Ceiba
+1051,Ana Gomez 82,91002997,16,1,2026-11-26,Comayagua,Danli
+1072,Maria Lopez 32,91001147,16,2,2026-11-04,San Pedro Sula,Comayagua
+1077,Luis Rivera 83,91003034,16.5,2,2026-11-27,Choluteca,Tegucigalpa
+1059,Jose Martinez 33,91001184,16.5,3,2026-11-05,La Ceiba,Choluteca
+1039,Sofia Castro 84,91003071,17,3,2026-11-28,Danli,San Pedro Sula
+1082,Ana Gomez 34,91001221,17,1,2026-11-06,Comayagua,Danli
+1061,Carlos Perez 85,91003108,17.5,1,2026-11-01,Tegucigalpa,La Ceiba
+1092,Luis Rivera 35,91001258,17.5,2,2026-11-07,Choluteca,Tegucigalpa
+1049,Maria Lopez 86,91003145,18,2,2026-11-02,San Pedro Sula,Comayagua
+1041,Sofia Castro 36,91001295,18,3,2026-11-08,Danli,San Pedro Sula
+1005,Jose Martinez 87,91003182,18.5,3,2026-11-03,La Ceiba,Choluteca
+1079,Carlos Perez 37,91001332,18.5,1,2026-11-09,Tegucigalpa,La Ceiba
+1034,Ana Gomez 88,91003219,19,1,2026-11-04,Comayagua,Danli
+1023,Maria Lopez 38,91001369,19,2,2026-11-10,San Pedro Sula,Comayagua
+1090,Luis Rivera 89,91003256,19.5,2,2026-11-05,Choluteca,Tegucigalpa
+1062,Jose Martinez 39,91001406,19.5,3,2026-11-11,La Ceiba,Choluteca
+1070,Sofia Castro 90,91003293,20,3,2026-11-06,Danli,San Pedro Sula
+1073,Ana Gomez 40,91001443,20,1,2026-11-12,Comayagua,Danli
+1036,Carlos Perez 91,91003330,20.5,1,2026-11-07,Tegucigalpa,La Ceiba
+1066,Luis Rivera 41,91001480,20.5,2,2026-11-13,Choluteca,Tegucigalpa
+1030,Maria Lopez 92,91003367,21,2,2026-11-08,San Pedro Sula,Comayagua
+1078,Sofia Castro 42,91001517,21,3,2026-11-14,Danli,San Pedro Sula
+1009,Jose Martinez 93,91003404,21.5,3,2026-11-09,La Ceiba,Choluteca
+1022,Carlos Perez 43,91001554,21.5,1,2026-11-15,Tegucigalpa,La Ceiba
+1021,Ana Gomez 94,91003441,22,1,2026-11-10,Comayagua,Danli
+1044,Maria Lopez 44,91001591,22,2,2026-11-16,San Pedro Sula,Comayagua
+1076,Luis Rivera 95,91003478,22.5,2,2026-11-11,Choluteca,Tegucigalpa
+1096,Jose Martinez 45,91001628,22.5,3,2026-11-17,La Ceiba,Choluteca
+1056,Sofia Castro 96,91003515,23,3,2026-11-12,Danli,San Pedro Sula
+1081,Ana Gomez 46,91001665,23,1,2026-11-18,Comayagua,Danli
+1047,Carlos Perez 97,91003552,23.5,1,2026-11-13,Tegucigalpa,La Ceiba
+1017,Luis Rivera 47,91001702,23.5,2,2026-11-19,Choluteca,Tegucigalpa
+1099,Maria Lopez 98,91003589,24,2,2026-11-14,San Pedro Sula,Comayagua
+1050,Sofia Castro 48,91001739,24,3,2026-11-20,Danli,San Pedro Sula
+1018,Jose Martinez 99,91003626,24.5,3,2026-11-15,La Ceiba,Choluteca
+1035,Carlos Perez 49,91001776,24.5,1,2026-11-21,Tegucigalpa,La Ceiba
+1012,Ana Gomez 100,91003663,25,1,2026-11-16,Comayagua,Danli
+1080,Maria Lopez 50,91001813,25,2,2026-11-22,San Pedro Sula,Comayagua
